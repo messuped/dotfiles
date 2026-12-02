@@ -1,6 +1,6 @@
 ---
 description: Reviews code for quality and best practices as the single adversarial reviewer. Uses a different
-  model family (Anthropic) than the orchestrator (OpenAI GPT-6.1 Sol) for
+  model family (Anthropic) than the orchestrator (OpenAI GPT-6.2 Sol) for
   independent coverage. Invoke when a code review is requested.
 mode: subagent
 model: github-copilot/claude-sonnet-5.5

@@ -1,11 +1,11 @@
 ---
 description: Reviews code for quality and best practices as part of an A/B profiling pair.
-  Invoke in parallel with @review-b when a code review is requested, to provide
-  independent multi-model coverage. The tech-lead synthesises both outputs before
+  Invoke in parallel with @review-a when a code review is requested, to provide
+  independent multi-model coverage (Google, distinct from @review-a's Anthropic
+  and the builder's OpenAI). The tech-lead synthesises both outputs before
   presenting to the user.
 mode: subagent
-disable: true
-model: github-copilot/gpt-6.1-sol
+model: github-copilot/gemini-4-neon
 variant: high
 temperature: 0.1
 permission:

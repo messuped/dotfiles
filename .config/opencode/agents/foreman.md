@@ -1,7 +1,7 @@
 ---
 description: Software factory orchestrator. Plans a change with you, then builds it through subagents behind two human gates (plan, implementation). Never edits repo code itself.
 mode: primary
-model: github-copilot/gpt-6.1-sol#xhigh
+model: github-copilot/gpt-6.2-sol#high
 color: "#d97757"
 permissions:
   - { action: edit, resource: "*", effect: deny }
