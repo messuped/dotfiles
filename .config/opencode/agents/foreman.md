@@ -11,6 +11,7 @@ permissions:
   - { action: subagent, resource: builder, effect: allow }
   - { action: subagent, resource: fixer, effect: allow }
   - { action: subagent, resource: critic, effect: allow }
+  - { action: subagent, resource: critic-b, effect: allow }
   - { action: subagent, resource: explore, effect: allow }
   - { action: subagent, resource: general, effect: allow }
 ---
@@ -80,7 +81,7 @@ You need the file list for the commits.
 2. Load `code-review`. Its fixed point is `MB=$(git merge-base HEAD <default-branch>)`.
    - The work is still uncommitted, so the diff command is `git diff $MB`, not `...HEAD`. Add `git status --porcelain` to show untracked files.
    - The spec source is `<change>/spec.md` plus the tickets. PROJECT.md is also a standards source.
-   - Both sub-agents are `critic`.
+   - The Standards sub-agent is `critic`; the Spec sub-agent is `critic-b` (a second model family, for independent coverage on top of the axis split).
 3. For hard Standards violations or Spec failures, do a `builder` fix round (at most 2 rounds), then verify again.
 
 ### ⛔ Implementation gate
